@@ -1,0 +1,40 @@
+<!-- Lab 19-20: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal</title>
+    <style>
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 3px solid #ff9800;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content">Skip to Main Content</a>
+    <header>
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=400" alt="Chitkara University Main Campus Building" width="240">
+        <h1>Accessible Student Helpdesk Portal</h1>
+    </header>
+    <nav aria-label="Primary Navigation">
+        <a href="#courses">Courses</a> | <a href="#helpdesk">Helpdesk Form</a>
+    </nav>
+    <hr>
+    <main id="main-content">
+        <section id="helpdesk">
+            <h2>Student Support Form</h2>
+            <form aria-label="Accessible Support Form">
+                <label for="stName">Full Name (Required):</label><br>
+                <input type="text" id="stName" value="Aryan" aria-required="true" required><br><br>
+
+                <label for="stIssue">Describe Issue:</label><br>
+                <textarea id="stIssue" rows="3" cols="35" required></textarea><br><br>
+
+                <button type="submit">Submit Request</button>
+            </form>
+            <p role="status" aria-live="polite">Keyboard Tab navigation and screen-reader labels are enabled.</p>
+        </section>
+    </main>
+</body>
+</html>
