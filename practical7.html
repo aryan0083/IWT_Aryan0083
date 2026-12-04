@@ -1,0 +1,26 @@
+<!-- Lab 13-14: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration (With HTML5 Validation)</h1>
+    <form action="#" method="post">
+        <label for="sname">Full Name (3-30 Alphabets):</label><br>
+        <input type="text" id="sname" minlength="3" maxlength="30" pattern="[A-Za-z ]+" value="Aryan" required><br><br>
+
+        <label for="email">University Email:</label><br>
+        <input type="email" id="email" placeholder="aryan@chitkara.edu.in" required><br><br>
+
+        <label for="roll">Roll Number (10 Digits):</label><br>
+        <input type="text" id="roll" pattern="[0-9]{10}" placeholder="2610990001" required><br><br>
+
+        <label for="marks">12th Percentage (0 to 100):</label><br>
+        <input type="number" id="marks" min="0" max="100" step="0.01" value="92.5" required><br><br>
+
+        <button type="submit">Submit Form</button>
+    </form>
+</body>
+</html>
