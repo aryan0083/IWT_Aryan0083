@@ -1,0 +1,30 @@
+<!-- Lab 33-34: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Transforms, Transitions &amp; Keyframe Animations</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f3f7f4; }
+        .card {
+            width: 260px; margin: 25px auto; padding: 20px; background: #fff;
+            border: 2px solid #2e7d32; border-radius: 8px;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .card:hover { transform: scale(1.06); box-shadow: 0 8px 18px rgba(0,0,0,0.15); }
+        button { background: #2e7d32; color: #fff; border: none; padding: 10px 20px; transition: 0.3s; }
+        button:hover { background: #1b5e20; transform: translateY(-3px); }
+        .anim-box { width: 65px; height: 65px; background: #b71c1c; margin: 25px auto; animation: slide 2s infinite alternate; }
+        @keyframes slide { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+    </style>
+</head>
+<body>
+    <h1>CSS Transitions &amp; Animations</h1>
+    <div class="card">
+        <h3>Interactive Card</h3>
+        <p>Hover to scale and elevate smoothly</p>
+        <button>Explore</button>
+    </div>
+    <div class="anim-box"></div>
+</body>
+</html>
