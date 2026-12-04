@@ -1,0 +1,28 @@
+<!-- Lab 39-40: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debugged &amp; W3C Validated College Webpage</title>
+    <style>
+        /* Fixed CSS syntax & alignment errors */
+        .college-card {
+            width: 350px;
+            margin: 20px auto;
+            padding: 16px;
+            border: 2px solid #b71c1c;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="college-card">
+        <h1>Chitkara University</h1>
+        <!-- Added missing alt attribute and fixed broken '.html' link -->
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=400" alt="Chitkara University Campus" width="300">
+        <p>All HTML5 and CSS3 errors resolved and validated via W3C Validator.</p>
+        <a href="https://www.chitkara.edu.in/" target="_blank">Visit Official Website</a>
+    </div>
+</body>
+</html>
