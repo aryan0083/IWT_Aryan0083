@@ -1,0 +1,23 @@
+<!-- Lab 41-44: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance-Optimized College Event Webpage</title>
+    <style>
+        /* Minified / Optimized Critical CSS */
+        body{font-family:Arial,sans-serif;margin:0;padding:20px;background:#fafafa}
+        .gallery{display:flex;flex-wrap:wrap;gap:16px}
+        .gallery img{max-width:100%;height:auto;border-radius:6px}
+    </style>
+</head>
+<body>
+    <h1>Optimized College Event Gallery</h1>
+    <p>Images use modern WebP format, explicit width/height attributes, and lazy loading for fast load times.</p>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&fm=webp" alt="Event Stage" width="400" height="250">
+        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&fm=webp" alt="Live Concert" width="400" height="250" loading="lazy">
+    </div>
+</body>
+</html>
