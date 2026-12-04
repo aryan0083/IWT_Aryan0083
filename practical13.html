@@ -1,0 +1,32 @@
+<!-- Lab 25-26: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model Product Card</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background-color: #f4f1ea; }
+        .product-card {
+            width: 300px;
+            height: 360px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 3px solid #5d4037;
+            border-radius: 10px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .price { background-color: #fff8e1; color: #c62828; font-weight: bold; padding: 8px; margin: 12px 0; }
+        button { background-color: #5d4037; color: #fff; border: none; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="product-card">
+        <h2>Web Tech Handbook</h2>
+        <p>Complete HTML5, CSS3 &amp; Bootstrap 5 Lab Guide</p>
+        <div class="price">Price: Rs. 299</div>
+        <button>Buy Now</button>
+    </div>
+</body>
+</html>
