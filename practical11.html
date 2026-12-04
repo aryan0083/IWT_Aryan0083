@@ -1,0 +1,25 @@
+<!-- Lab 21-22: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inline, Internal &amp; External CSS</title>
+    <!-- External CSS Link (create style.css with .external-card { background:#fff; padding:1rem; border-left:4px solid #0d47a1; }) -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Internal CSS */
+        body { font-family: Arial, sans-serif; font-size: 16px; background-color: #f0f4f8; margin: 20px; }
+        h2 { color: #1a237e; text-transform: uppercase; letter-spacing: 1px; }
+        .internal-box { background-color: #fffde7; border: 2px solid #fbc02d; padding: 15px; margin: 12px 0; }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS -->
+    <h1 style="background-color: #b71c1c; color: #ffffff; text-align: center; padding: 14px;">
+        Inline, Internal &amp; External CSS Demo
+    </h1>
+    <h2>Typography &amp; Selectors</h2>
+    <div class="internal-box">This box is styled using Internal CSS classes, hex colors, and px units.</div>
+    <div class="external-card">This box is styled using an External CSS stylesheet (style.css).</div>
+</body>
+</html>
