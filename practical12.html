@@ -1,0 +1,32 @@
+<!-- Lab 23-24: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors, Specificity &amp; Inheritance</title>
+    <style>
+        /* Inheritance */
+        body { font-family: Verdana, sans-serif; color: #333; background-color: #eef2f6; }
+        /* Element Selector (0,0,1) */
+        p { color: gray; }
+        /* Class Selector (0,1,0) */
+        .branch { color: darkgreen; font-weight: bold; }
+        /* ID Selector (1,0,0) - highest specificity among these */
+        #student-title { color: #b71c1c; text-align: center; }
+        /* Descendant Combined Selector */
+        .card h2 { border-bottom: 2px solid #90caf9; padding-bottom: 4px; }
+        /* Attribute Selector */
+        input[type="text"] { border: 2px solid #1565c0; padding: 6px; }
+        .card { background: #fff; width: 60%; margin: 25px auto; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1 id="student-title">Aryan</h1>
+        <h2>Student Profile</h2>
+        <p class="branch">B.E. Computer Science &amp; Engineering — Semester 1</p>
+        <p>Chitkara University, Punjab</p>
+        <input type="text" placeholder="Enter remark">
+    </div>
+</body>
+</html>
