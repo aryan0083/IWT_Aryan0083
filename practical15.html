@@ -1,0 +1,31 @@
+<!-- Lab 29-30: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+        header { background: #b71c1c; color: #fff; text-align: center; padding: 3vh 2vw; font-size: 2rem; }
+        .container { width: 90%; margin: 2vh auto; }
+        .grid { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+        .card { background: #fff; width: 31%; padding: 1rem; box-sizing: border-box; border-radius: 6px; }
+        /* Tablet Breakpoint */
+        @media (max-width: 900px) { .card { width: 47%; } }
+        /* Mobile Breakpoint */
+        @media (max-width: 600px) { .card { width: 100%; } }
+    </style>
+</head>
+<body>
+    <header>THE CAMPUS CHRONICLE</header>
+    <div class="container">
+        <h2>Latest Headlines</h2>
+        <div class="grid">
+            <div class="card"><h3>National Hackathon 2026</h3><p>500+ students competed in the 24-hour coding event.</p></div>
+            <div class="card"><h3>AI &amp; Cloud Workshop</h3><p>Hands-on sessions organized for B.E. CSE students.</p></div>
+            <div class="card"><h3>Annual Sports Meet</h3><p>Inter-department tournaments begin this Friday.</p></div>
+        </div>
+    </div>
+</body>
+</html>
